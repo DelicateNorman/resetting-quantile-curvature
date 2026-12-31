@@ -1,0 +1,8 @@
+final 2154
+point 2606
+Short times and weighted tails passed.
+Sample quantile curvatures at y = .01 9.90101723e-5 0.0308572145 7.71104172 1546.97172
+Sample quantile curvatures at y = .5 9.94949998e-5 0.0160820177 1.05216323 16.0399196
+Sample quantile curvatures at y = 1.58 0.000101354059 0.00486194321 0.0540684328 0.339915369
+Sample quantile curvatures at y = 2.5 0.000103808759 0.0033588176 0.0134844785 0.0625292473
+Weighted integrals through n = 8 0.212522147423 0.257157572863

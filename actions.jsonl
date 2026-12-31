@@ -1,0 +1,28 @@
+{"timestamp": "2026-12-30T02:43:36.723Z", "action": "Checked rank means, identical initial distances and the empirical ordering of optimal rates."}
+{"timestamp": "2026-12-30T02:44:41.538Z", "action": "Explored the jump of the survival transform."}
+{"timestamp": "2026-12-30T02:45:23.151Z", "action": "Compared estimates for the weighted renewal kernel."}
+{"timestamp": "2026-12-30T02:46:33.340Z", "action": "Tested convolutions of the tilted survival."}
+{"timestamp": "2026-12-30T02:47:37.199Z", "action": "Explored time normalization of the rate derivative."}
+{"timestamp": "2026-12-30T02:49:53.941Z", "action": "Examined the remainder after pole subtraction."}
+{"timestamp": "2026-12-30T02:50:05.430Z", "action": "Reduced Gaussian integrals to bounds on a two-dimensional domain."}
+{"timestamp": "2026-12-30T02:51:42.551Z", "action": "Compared the scalar weighted-tail formulas."}
+{"timestamp": "2026-12-30T02:52:16.004Z", "action": "Checked the Brownian resetting transform and pole."}
+{"timestamp": "2026-12-30T02:52:16.258Z", "action": "Checked critical population results and resetting protocols."}
+{"timestamp": "2026-12-30T02:52:16.487Z", "action": "Compared the first variation of the quantile."}
+{"timestamp": "2026-12-30T02:52:44.716Z", "action": "Explored curvatures of individual quantile times."}
+{"timestamp": "2026-12-30T02:54:37.398Z", "action": "Wrote the convexity equivalence and small-time argument."}
+{"timestamp": "2026-12-30T02:55:42.204Z", "action": "Developed the smooth remainder and the low-rate comparison."}
+{"timestamp": "2026-12-30T02:56:57.614Z", "action": "Completed the high-rate estimate with the multiplicity of possible negative factors."}
+{"timestamp": "2026-12-30T02:58:43.440Z", "action": "Documented numerical bounds, asymptotic curvature and limitations."}
+{"timestamp": "2026-12-30T02:58:45.355Z", "action": "Typeset the full paper."}
+{"timestamp": "2026-12-30T02:58:56.036Z", "action": "Reviewed the pages."}
+{"timestamp": "2026-12-30T02:59:30.271Z", "action": "Prepared interval checks of the two domains and scalar constants."}
+{"timestamp": "2026-12-30T02:59:30.271Z", "action": "Compared contour inversion with cut integrals and sampled implicit derivatives."}
+{"timestamp": "2026-12-30T03:00:02.097Z", "action": "Rejected six strengthened tests."}
+{"timestamp": "2026-12-30T03:00:03.014Z", "action": "Passed the modified subdivision at higher precision."}
+{"timestamp": "2026-12-30T03:00:10.183Z", "action": "Compared diagnostics at higher working precision."}
+{"timestamp": "2026-12-30T03:00:28.693Z", "action": "Recorded reproducible checks."}
+{"timestamp": "2026-12-30T03:00:34.486Z", "action": "Checked the current newly posed problem form."}
+{"timestamp": "2026-12-30T03:00:38.006Z", "action": "Compared a second clean run."}
+{"timestamp": "2026-12-30T03:01:11.617Z", "action": "Separated the open convexity question from the ranking theorem."}
+{"timestamp": "2026-12-30T03:02:42.415Z", "action": "Recorded verification and limits."}
